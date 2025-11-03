@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT" verbose="5">
+  <test thread-count="5" name="Test(failed)" verbose="5">
+    <classes>
+      <class name="testcase.TC_002_LoginFunctionality">
+        <methods>
+          <include name="setValues"/>
+          <include name="loginFunctionality"/>
+          <include name="preConditions"/>
+          <include name="postConditions"/>
+        </methods>
+      </class> <!-- testcase.TC_002_LoginFunctionality -->
+      <class name="testcase.TC_001_CreateLead">
+        <methods>
+          <include name="createLead"/>
+          <include name="setValues"/>
+          <include name="preConditions"/>
+          <include name="postConditions"/>
+        </methods>
+      </class> <!-- testcase.TC_001_CreateLead -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
